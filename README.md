@@ -1,4 +1,4 @@
-# Aras DSS Application
+
 ##### Step 1 - Clone repositori ke local device
 ```
 git clone ... 
